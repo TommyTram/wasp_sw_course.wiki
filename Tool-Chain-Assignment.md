@@ -6,8 +6,10 @@ Tommy - 3 years experience
 Ivo - 0 years experience
 Arian - 0 years experience
 
-What tasks were easy? 
+> What tasks were easy? 
 
-Were there problems that were difficult to sort out? 
+> Were there problems that were difficult to sort out? 
 
-What surprised you?
+> What surprised you?
+
+# Itteration 2
