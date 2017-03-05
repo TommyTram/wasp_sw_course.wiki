@@ -25,7 +25,10 @@ That everything worked smooth and was easier than it seemed at start.
 > Reflect and discuss briefly what you have done in this iteration. 
 
 > What went well?
+Dividing the issues and writing the code seperately.
 
-> What would you like to improve or do differently? 
+> What would you like to improve or do differently?
+Make sure everybody pulls, run the junit-tests before commiting.
 
 > What surprised you?
+How easy it was to set up a test.
