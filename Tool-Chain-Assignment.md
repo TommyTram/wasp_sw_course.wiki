@@ -21,3 +21,11 @@ Setting up Ant with the build file was a bit of a hassle to understand what ever
 That everything worked smooth and was easier than it seemed at start.
 
 # Iteration 2
+
+> Reflect and discuss briefly what you have done in this iteration. 
+
+> What went well?
+
+> What would you like to improve or do differently? 
+
+> What surprised you?
