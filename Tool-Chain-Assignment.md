@@ -20,7 +20,7 @@ Setting up Ant with the build file was a bit of a hassle to understand what ever
 
 That everything worked smooth and was easier than it seemed at start.
 
-# Iteration 2
+# Iteration 2 (Test-Driven Development)
 
 > Reflect and discuss briefly what you have done in this iteration. 
 
