@@ -1,4 +1,4 @@
-Welcome to the wasp_sw_course wiki!
+# Itteration 1 (Getting started)
 
 What was your background expertise on version control systems? 
 Tommy
