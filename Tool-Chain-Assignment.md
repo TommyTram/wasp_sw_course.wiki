@@ -9,12 +9,15 @@ Ivo - 0 years experience
 Arian - 0 years experience
 
 > What tasks were easy? 
+
 Writing the base code for the translation was simple.
 
 > Were there problems that were difficult to sort out? 
+
 Setting up Ant with the build file was a bit of a hassle to understand what every line of xml code. JUnit was also new, but a bit easier.
 
 > What surprised you?
+
 That everything worked smooth and was easier than it seemed at start.
 
 # Iteration 2
