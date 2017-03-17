@@ -32,3 +32,12 @@ Make sure everybody pulls, run the junit-tests before commiting.
 
 > What surprised you?
 How easy it was to set up a test.
+
+# Iteration 3 (Code review)
+
+> Discuss the current design. Is the code clean?
+Yes!
+> Is there a need for larger refactorings? 
+No!
+> Do you need to agree on some design issues or coding conventions?
+We have already agreed upon this before starting the project!
