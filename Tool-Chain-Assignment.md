@@ -56,3 +56,7 @@ Maybe we should have each created a feature branch on github and committed to ea
 > What surprised you? 
 
 Nothing
+
+# Iteration 4 (Continuous Integration)
+
+> ?
