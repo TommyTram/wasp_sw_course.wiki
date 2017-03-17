@@ -60,3 +60,12 @@ Nothing
 # Iteration 4 (Continuous Integration)
 
 > ?
+
+## Reflections
+
+> What went well? 
+
+> What would you like to improve or do differently? 
+
+> What surprised you?
+
