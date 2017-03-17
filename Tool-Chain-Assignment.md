@@ -59,7 +59,11 @@ Nothing
 
 # Iteration 4 (Continuous Integration)
 
-> ?
+> Is it easy to install? Does it work? Is there something in the code or documentation that could be improved?
+Their code was easy to install and everything worked. The following list contains things that could be improved and things that we changed:
+1. Add .mp3 files as a ignored file in the git repo since they are getting generated in the folder
+2. The first vowel method seemed a bit big, and we suggested adding a new and cleaner method.
+3. We added cosmetic changes to the code meaning, blank spaces, line breaks, shorter code lines. 
 
 ## Reflections
 
@@ -68,4 +72,3 @@ Nothing
 > What would you like to improve or do differently? 
 
 > What surprised you?
-
