@@ -79,3 +79,18 @@ in the code review of another team we made some cosmetic changes. That may not h
 > What surprised you?
 
 Nothing
+
+> What is your general opinion on the assignment: Was it worthwhile? 
+
+The group considers that the project was worth while since we got to experience to understand the importance of having pre-defined tests for a project. 
+
+> Too easy or too difficult? Do you have suggestions for improvements? 
+It was in between. Just right for what we needed to learn. 
+
+We liked that everything was well-defined and it was easy to allocate your time and ambition when it clearly stated how many hours we were expected to put in.
+
+
+> How much of the optional tasks did you do? 
+None.
+
+# Assignment complete
