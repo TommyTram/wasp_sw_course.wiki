@@ -45,14 +45,14 @@ No!
 
 We have already agreed upon this before starting the project!
 
-What went well? 
+> What went well? 
 
 working in separate branches and different possible solutions. We then had a discussion to choose the best implementation and chose the best algorithm and made a pull request. 
 
-What would you like to improve or do differently? 
+> What would you like to improve or do differently? 
 
 Maybe we should have each created a feature branch on github and committed to each branch before deciding which is the best one and only creating one branch. 
 
-What surprised you? 
+> What surprised you? 
 
 Nothing
