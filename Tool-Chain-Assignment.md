@@ -70,6 +70,12 @@ Their code was easy to install and everything worked. The following list contain
 
 > What went well? 
 
+It was very easy to fork out a branch of someone else repository. We could then work on improvements as a team and when we are satisfied with the whole solution we made the pull request. 
+
 > What would you like to improve or do differently? 
 
+in the code review of another team we made some cosmetic changes. That may not have been correct. The code was a little harder to read. Than our code. 
+
 > What surprised you?
+
+Nothing
