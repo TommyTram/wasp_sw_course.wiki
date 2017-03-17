@@ -4,7 +4,7 @@
 
 Tommy - 3 years experience
 
-Ivo - 0 years experience
+Ivo - 0.5 years experience
 
 Arian - 0 years experience
 
